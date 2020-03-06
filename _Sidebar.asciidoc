@@ -1,0 +1,48 @@
+[sidebar]
+[cols="^.>,^.<" options="header"]
+|===
+|image:images/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:gray}
+{set:cellbgcolor:gray}
+|image:images/ru.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home-ru_RU]
+|===
+== RobotDyn Products
+.Modules
+[%collapsible]
+====
+.Relays&Switches
+[%collapsible]
+=====
+* *link:Button-Keypad-4x4-module-Assembled[Button_Keypad_4x4_module_(Assembled)]*
+* *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
+=====
+.Other
+[%collapsible]
+=====
+* *link:Mod-LED-Display-4D-7S-TM1637-30x14mm[Mod-LED-Display-4D-7S-TM1637-30x14mm]*
+* *link:Mod-MatrixLED-8x8-MAX7221[Mod-MatrixLED-8x8-MAX7221]*
+=====
+====
+.Documents
+[%collapsible]
+====
+* *link:Button-Keypad-4x4-module-Assembled[Button_Keypad_4x4_module_(Assembled)]*
+* *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
+* *link:Mod-LED-Display-4D-7S-TM1637-30x14mm[Mod-LED-Display-4D-7S-TM1637-30x14mm]*
+* *link:Mod-MatrixLED-8x8-MAX7221[Mod-MatrixLED-8x8-MAX7221]*
+====
+ 
+
+=== Projects
+ 
+// The title attribute is used as
+// clickable text to open the example block.
+.DIY Project Examples
+[%collapsible]
+====
+* *link:Basic-networking-setup-of-ETH-boards[Basic networking setup of ETH boards]*
+* *link:Advanced-Use-Cases-for-RobotDyn-Ethernet-boards[Advanced use cases of ETH boards]*
+* *link:TM1637-7-segment-LED-examples[TM1637 7-segment LED examples]*
+* *link:max7221-8x8-led-examples[MAX7221 8x8 LED matrix examples]*
+* *link:TM1637-7-segment-LED-examples[RTC examples]*
+* *link:max72xx-pong-game[PONG Game with MAX7219 LED Matrix module]*
+====
